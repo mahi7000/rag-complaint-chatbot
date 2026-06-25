@@ -1,0 +1,7 @@
+[server]
+# Block Streamlit from scanning third-party dependency modules deeply
+folderWatchBlacklist = [
+    "*/venv/*",
+    "*/site-packages/*",
+    "*/transformers/models/*"
+]
